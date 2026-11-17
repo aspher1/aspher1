@@ -1,52 +1,32 @@
 # Randy Kawka
 
-I build web apps and browser extensions with React and TypeScript, and use Python for research tools.
+**Full-stack applications · Workflow automation · Python tooling**
 
-I'm looking for a junior software engineering role, especially in frontend, full-stack development, or automation.
+I’m an Engineering Science student at Hudson County Community College. I build applications with React, Next.js, and TypeScript, and use Python for simulation and data tools. I’m looking for software engineering internships and junior roles in full-stack, frontend, or automation.
 
-[Portfolio and project notes](https://github.com/aspher1/software-engineering-portfolio)
+[Engineering portfolio](https://github.com/aspher1/software-engineering-portfolio) · [Frontend](https://github.com/aspher1/software-engineering-portfolio/blob/main/jobs/frontend-software-engineer.md) · [Full-stack & automation](https://github.com/aspher1/software-engineering-portfolio/blob/main/jobs/full-stack-automation.md) · [Python & reliability](https://github.com/aspher1/software-engineering-portfolio/blob/main/jobs/python-reliability.md)
 
-## Projects
+## Start with these projects
 
-These are local prototypes with private source. Each one has a public write-up.
+**[PortalOps AI](https://github.com/aspher1/Portalops)** · *Next.js, TypeScript, Vitest*  
+A healthcare workflow prototype that requires human approval for submissions and destructive steps, limits retries, and records execution evidence. Uses synthetic payer data.  
+[Architecture](https://github.com/aspher1/Portalops/blob/main/docs/ARCHITECTURE.md) · [Executor tests](https://github.com/aspher1/Portalops/blob/main/tests/execution.test.ts)
 
-### Acre
+**[rhbot](https://github.com/aspher1/robinhood-bot)** · *Python, SQLite, pytest*  
+A paper-only research engine with an audit ledger, quote freshness checks, and exposure limits. Live order placement is disabled.  
+[Risk controls](https://github.com/aspher1/robinhood-bot/blob/main/rhbot/risk.py) · [Safety tests](https://github.com/aspher1/robinhood-bot/blob/main/tests/test_safety.py)
 
-A Next.js app for comparing properties, estimating monthly costs, and organizing buyer research. Missing costs stay marked as unknown.
+**[Rainlight](https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/anime-director-studio.md)** · *React, TypeScript, Electron*  
+A desktop animation editor with frame-by-frame seeking, exposure timing, and shot review. The public case study includes a local preview and explains what was tested; source is private.
 
-<a href="https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/acre.md"><img src="https://raw.githubusercontent.com/aspher1/software-engineering-portfolio/main/assets/previews/acre-workspace-preview.png" alt="Acre property research workspace with sample buyer data" width="760"></a>
+## More public code
 
-*Local preview with sample buyers.*
+- **[CreditAsk](https://github.com/aspher1/Credit-task):** Inspection intake, per-job access checks, and human-reviewed drafting. Payments use Stripe test mode; the prototype does not parse uploaded inspection files. [Access-control tests](https://github.com/aspher1/Credit-task/blob/main/tests/job-access.test.ts)
+- **[Jarvis Chart HUD](https://github.com/aspher1/Jarvis-main):** Chrome extension prototype with host adapters, a Shadow DOM overlay, and validation for mock chart data. [Host adapters](https://github.com/aspher1/Jarvis-main/blob/main/adapters.js) · [Offline validation](https://github.com/aspher1/Jarvis-main/blob/main/tests/validate.mjs)
 
-[More about Acre](https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/acre.md)
+## More case studies
 
-### Rainlight
+- **[Acre](https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/acre.md):** Property comparison and monthly cost estimates that leave missing costs marked as unknown.
+- **[QuarterPulse](https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/quarterpulse.md):** Market-data replay and simulated matching, with fee and risk constraints and a public verification summary.
 
-An animation editor built with React, TypeScript, and Electron. It brings shots, drawings, and frame timing into one workspace.
-
-<a href="https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/anime-director-studio.md"><img src="https://raw.githubusercontent.com/aspher1/software-engineering-portfolio/main/assets/anime-director-studio-rainlight-v8.png" alt="Rainlight animation editor with a scene preview, editing panels, and timeline" width="760"></a>
-
-*Local editor preview. The artwork was imported and remains under review.*
-
-[More about Rainlight](https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/anime-director-studio.md)
-
-### QuarterPulse
-
-A Python project for researching prediction markets, replaying data, and simulating orders.
-
-<a href="https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/quarterpulse.md"><img src="https://raw.githubusercontent.com/aspher1/software-engineering-portfolio/main/assets/previews/quarter-synthetic-workspace.png" alt="QuarterPulse research dashboard in synthetic-feed and paper simulation mode" width="760"></a>
-
-*Local preview using fictional instruments and a synthetic feed. Live trading and returns remain unverified.*
-
-[More about QuarterPulse](https://github.com/aspher1/software-engineering-portfolio/blob/main/projects/quarterpulse.md)
-
-## Public repos
-
-- **[PortalOps](https://github.com/aspher1/Portalops)**: An automation prototype that uses sample workflows to test approval steps and retries. [Execution code](https://github.com/aspher1/Portalops/blob/main/lib/execution.ts) · [Tests](https://github.com/aspher1/Portalops/blob/main/tests/execution.test.ts)
-- **[rhbot](https://github.com/aspher1/robinhood-bot)**: A Python tool for paper-trading experiments, with SQLite records, quote checks, and risk limits. [Risk rules](https://github.com/aspher1/robinhood-bot/blob/main/rhbot/risk.py) · [Tests](https://github.com/aspher1/robinhood-bot/blob/main/tests/test_safety.py)
-- **[CreditAsk](https://github.com/aspher1/Credit-task)**: Forms, uploads, and human-reviewed drafts. Storage and extraction are prototypes, and payments use Stripe test mode. [Access checks](https://github.com/aspher1/Credit-task/blob/main/lib/job-access.ts) · [Tests](https://github.com/aspher1/Credit-task/blob/main/tests/job-access.test.ts)
-- **[Jarvis Chart HUD](https://github.com/aspher1/Jarvis-main)**: A Chrome chart overlay using Shadow DOM. It uses mock data and needs a permissions review before distribution. [Overlay code](https://github.com/aspher1/Jarvis-main/blob/main/content.js) · [Validation checks](https://github.com/aspher1/Jarvis-main/blob/main/tests/validate.mjs)
-
-I use AI tools as part of my development process. The project write-ups cover testing, limitations, and reused assets.
-
-Project notes by role: [Frontend](https://github.com/aspher1/software-engineering-portfolio/blob/main/jobs/frontend-software-engineer.md) · [Full-stack and automation](https://github.com/aspher1/software-engineering-portfolio/blob/main/jobs/full-stack-automation.md) · [Python](https://github.com/aspher1/software-engineering-portfolio/blob/main/jobs/python-reliability.md)
+The [full portfolio](https://github.com/aspher1/software-engineering-portfolio) links to source, tests, screenshots, and known limits for each project. These are prototypes and research tools, not production or customer deployments.
